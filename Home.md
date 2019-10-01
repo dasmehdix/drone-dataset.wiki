@@ -1,1 +1,1 @@
-![reis](https://thewitcher.com/img/games/Witcher2/witcher2_en.6.jpg)
+Will be updated!
